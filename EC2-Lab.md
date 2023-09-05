@@ -16,10 +16,10 @@ _And here are the steps to follow to complete the lab:_
 
 <img width="914" alt="Screen Shot 2023-02-20 at 9 24 36 PM" src="https://user-images.githubusercontent.com/25653204/220231682-2bcbc94d-750b-44be-9030-21d5f01acf04.png">
 
-5. Under "Application and OS Images (Amazon Machine Image)", leave the defaults alone - so it should look something like this (with Amazon Linux and the Amazon Linux 2 AMI selected):
+5. Under "Application and OS Images (Amazon Machine Image)", in the dropdown that says Amazon Machine Image (AMI), go ahead and select `Amazon Linux 2 AMI (HVM)` - so it should look something like this (with Amazon Linux and the Amazon Linux 2 AMI selected):
 
-<img width="841" alt="Screen Shot 2023-02-20 at 9 25 47 PM" src="https://user-images.githubusercontent.com/25653204/220231853-7fc9c415-d174-45d0-a472-e973a5536240.png">
 
+<img width="798" alt="Screen Shot 2023-09-05 at 7 35 46 AM" src="https://github.com/varoonsahgal/cg-edge-2023/assets/25653204/a6f76bcd-00dd-4f5d-add3-d3acde0ce6ce">
 
 6. Under instance type, leave the default alone, so it looks like this:
 <img width="856" alt="Screen Shot 2023-02-20 at 9 27 00 PM" src="https://user-images.githubusercontent.com/25653204/220232018-b2d0ec31-05f0-4c7a-865e-8441b6f24ac0.png">
