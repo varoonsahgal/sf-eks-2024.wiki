@@ -26,7 +26,9 @@ _And here are the steps to follow to complete the lab:_
 <img width="834" alt="Screen Shot 2023-09-05 at 7 38 04 AM" src="https://github.com/varoonsahgal/cg-edge-2023/assets/25653204/9a8872b5-7c67-4aa0-9338-b00fd7a39650">
 
 
-7. Under the key pair (login) section, go ahead and click on the blue text that says `Create new key pair` and then put in "put your full name here key pair" - so "Andrew Smith key pair" for example.  
+7. Under the key pair (login) section, go ahead and click on the blue text that says `Create new key pair` and then put in a name "put your full name here key pair" - so "Andrew Smith key pair" for example.  
+
+You can leave all the other defaults alone and just click on the orange button that says `Create key pair`.
 
 The key pair is how we connect to our EC2 instance.  We do not want to let just anyone connect to your EC2 instance, so think of the key pair like house keys for your EC2 instance:
 
