@@ -143,3 +143,9 @@ Also allow SSH traffic from anywhere as shown in the screenshot below:
 
 But remember, we did NOT install Apache manually for this EC2 instance - the reason it came with the instance is because we created our very own AMI with Apache pre-installed.  Pretty cool right? 
 
+Drawing from today here:
+
+<img width="954" alt="Screen Shot 2023-09-05 at 7 36 23 PM" src="https://github.com/varoonsahgal/cg-edge-2023/assets/25653204/352f5a8b-88b0-4e93-8b64-75e319f0859f">
+
+
+
