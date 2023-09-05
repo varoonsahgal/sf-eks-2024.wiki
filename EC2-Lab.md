@@ -21,10 +21,12 @@ _And here are the steps to follow to complete the lab:_
 
 <img width="798" alt="Screen Shot 2023-09-05 at 7 35 46 AM" src="https://github.com/varoonsahgal/cg-edge-2023/assets/25653204/a6f76bcd-00dd-4f5d-add3-d3acde0ce6ce">
 
-6. Under instance type, leave the default alone, so it looks like this:
-<img width="856" alt="Screen Shot 2023-02-20 at 9 27 00 PM" src="https://user-images.githubusercontent.com/25653204/220232018-b2d0ec31-05f0-4c7a-865e-8441b6f24ac0.png">
+6. Under instance type, leave the default alone, so it looks something like this:
 
-7. Under key pair, go ahead and put in "put your name here key pair" - so "Andrew Smith key pair" for example.  The key pair is how we connect to our EC2 instance.  We do not want to let just anyone connect to anyone's EC2 instance, so think of the key pair like house keys for your EC2 instance:
+<img width="834" alt="Screen Shot 2023-09-05 at 7 38 04 AM" src="https://github.com/varoonsahgal/cg-edge-2023/assets/25653204/9a8872b5-7c67-4aa0-9338-b00fd7a39650">
+
+
+7. Under key pair, go ahead and put in "put your full name here key pair" - so "Andrew Smith key pair" for example.  The key pair is how we connect to our EC2 instance.  We do not want to let just anyone connect to anyone's EC2 instance, so think of the key pair like house keys for your EC2 instance:
 
 <img width="864" alt="Screen Shot 2023-02-20 at 9 31 36 PM" src="https://user-images.githubusercontent.com/25653204/220232565-7a3f8a55-b4da-4902-b237-9eb5b0ec1f84.png">
 
