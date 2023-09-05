@@ -26,7 +26,7 @@ _And here are the steps to follow to complete the lab:_
 <img width="834" alt="Screen Shot 2023-09-05 at 7 38 04 AM" src="https://github.com/varoonsahgal/cg-edge-2023/assets/25653204/9a8872b5-7c67-4aa0-9338-b00fd7a39650">
 
 
-7. Under the key pair (login) section, go ahead and click on the blue text that says `Create new key pair` and then put in a name "put your full name here key pair" - so "Andrew Smith key pair" for example.  
+7. Under the key pair (login) section, go ahead and click on the blue text that says `Create new key pair` and then put in a name "put your full name here key pair" - so "Andrew Smith key pair" for example.  You can leave the spaces out  - it might complain if you include spaces.
 
 You can leave all the other defaults alone and just click on the orange button that says `Create key pair`.
 
@@ -128,8 +128,11 @@ Then, click on the AMI ID and then the Launch instance from AMI button on the to
 
 <img width="825" alt="Screen Shot 2023-02-21 at 9 17 27 AM" src="https://user-images.githubusercontent.com/25653204/220369829-9a289367-22c1-4139-b3fd-7252195f4ec3.png">
 
-28.  Again, in network settings check the boxes for allow https traffic from the internet and http traffic from the internet:
-<img width="813" alt="Screen Shot 2023-02-21 at 9 18 57 AM" src="https://user-images.githubusercontent.com/25653204/220370180-99e72248-e0e3-4a79-867e-3613e8aeb05b.png">
+28.  In network settings check the boxes for allow https traffic from the internet and http traffic from the internet:
+
+Also allow SSH traffic from anywhere as shown in the screenshot below:
+
+<img width="813" alt="Screen Shot 2023-02-21 at 9 18 57 AM" src="https://user-images.githubusercontent.com/25653204/220370180-99e72248-e0e3-4a79-867e-3613e8aeb05b.png">.  
 
 
 29. For Configure storage and Advanced details sections leave the defaults alone - no changes necessary.
