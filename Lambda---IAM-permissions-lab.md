@@ -5,7 +5,7 @@
 5. In the Basic information section, set the following values:
     * Function name: “<YourFullNameHere>CreateDynamoDBTable"
     * Runtime: Python 3.7
-6. In Permissions, create a new role with basic Lambda permissions.
+6. In Permissions, create a new role with basic Lambda permissions.  This should be the default, so you don't need to do anything here actually
 7. Create the Lambda function.
 8. Copy and paste the Lambda function code here - but modify the table name to something like `YourFullName-Table` :
 
