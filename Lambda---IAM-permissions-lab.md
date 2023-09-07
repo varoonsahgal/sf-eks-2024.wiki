@@ -3,7 +3,7 @@
 3. Click Create function.
 4. Ensure that Author from scratch is selected.
 5. In the Basic information section, set the following values:
-    * Function name: “<YourFullNameHere>CreateDynamoDBTable"
+    * Function name: “<YourFullNameHere>CreateDynamoDBTable" - please change this name to something unique
     * Runtime: Python 3.7
 6. In Permissions, create a new role with basic Lambda permissions.  This should be the default, so you don't need to do anything here actually
 7. Create the Lambda function.
