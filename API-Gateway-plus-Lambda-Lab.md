@@ -18,3 +18,5 @@ In the index.mjs on line 11 change the name of the table to something unique and
 - Name the APIGateway something unique as well
 
 - sometimes the region may change on you - be sure that you are always in the `us-west-2` region
+
+- you will have to change the table name in the lambda code to match the name of the actual table in DynamoDB
