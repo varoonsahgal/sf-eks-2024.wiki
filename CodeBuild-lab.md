@@ -1,5 +1,7 @@
 First, please delete any S3 buckets that you are not using.  We have a limit of 100 buckets for our account that we may hit.
 
+Please make sure that you are doing everything in the `us-west-2` region.
+
 Then, execute the tutorial available at:
 
 https://docs.aws.amazon.com/codebuild/latest/userguide/getting-started.html
