@@ -104,7 +104,7 @@ The terraform init command initializes a working directory containing configurat
 
 And finally, the terraform apply command executes the actions proposed in a Terraform plan to create, update, or destroy infrastructure.  In our case, we are clearly creating infrastructure
 
-7. Verify the created resource in the AWS management console. Congrats! You have now seen IaC in action and have visual confirmation that a resource was actually created by looking at the AWS console.
+7. Verify the created resource in the AWS management console by navigating to the EC2 service in your web browser. Congrats! You have now seen IaC in action and have visual confirmation that a resource was actually created by looking at the AWS console.
 8. Now destroy this resource. Execute:
 
 ```console
