@@ -1,6 +1,6 @@
 In this lab, we will see how Terraform import works.
 
-First, create a new directory called "tfimport".  Then, create a main.tf file inside that directory - it should look like this
+First, create a new directory called "tfimport".  Then, create a main.tf file inside that directory - it should look like what we have below.
 
 Be sure to change the tag name of the EC2 instance to something unique for yourself
 
