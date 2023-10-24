@@ -12,10 +12,18 @@ Then, go ahead and run through steps 3-7.  Please be sure to give everything uni
 In `Step 5: Create your first pipeline in CodePipeline`, part 6 - instead of choosing codecommit as the source provider, choose github version 2:
 
 - Make sure that you are logged into Github
-- You will also need to click on the install button to get it connected.
-- Then click on the button that says "Connect to Github":
+- Then click on the button that says "Connect to Github"
 
 <img width="807" alt="Screen Shot 2023-10-23 at 11 24 44 PM" src="https://github.com/varoonsahgal/cg-edge-2023/assets/25653204/c6eaaf6a-0ee9-428f-97fe-8c53713c1296">
+
+- And then click on the `Install a new app` button as well:
+
+
+<img width="595" alt="Screen Shot 2023-10-24 at 2 18 34 PM" src="https://github.com/varoonsahgal/cg-edge-2023/assets/25653204/0bcc605a-a951-441f-9654-469058916139">
+
+
+Then, click on your github account - and select the repository that you want to connect.  This is how AWS communicates with Github!:
+<img width="582" alt="Screen Shot 2023-10-24 at 2 19 06 PM" src="https://github.com/varoonsahgal/cg-edge-2023/assets/25653204/4d41d917-559d-441c-b6b6-d6ed0d6d48c1">
 
 - AWS should auto-detect and connect to your github account
 - You should then see a list of repositories under `Repository name`
