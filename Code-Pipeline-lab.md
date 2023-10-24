@@ -4,6 +4,7 @@ Please skip steps 1 and 2 - instead of creating a repository in CodeCommit - you
 
 You should create a repository with the same contents as this repo here: https://github.com/varoonsahgal/sample-aws-ap
 
+Then, go ahead and run through steps 3-7.  Some very important additional notes are here - please read carefully:
 
 In `Step 5: Create your first pipeline in CodePipeline`, part 6 - instead of choosing codecommit as the source provider, choose github version 2:
 
@@ -19,10 +20,3 @@ In `Step 5: Create your first pipeline in CodePipeline`, part 6 - instead of cho
 
 
 
- 
-
-
-
-
-
-Go ahead and complete the optional milestones - 5 and 6 as well.
