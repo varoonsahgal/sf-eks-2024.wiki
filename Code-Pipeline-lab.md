@@ -1,7 +1,8 @@
 Execute the tutorial at: https://docs.aws.amazon.com/codepipeline/latest/userguide/tutorials-simple-codecommit.html
 
-Please skip steps 1 and 2 - instead of creating a repository in CodeCommit - you should go ahead and create a repo in Github instead.
+Please ensure you are in the `us-west-2` region as you go through the lab.  You can validate that in the top right corner of the AWS console.
 
+Please skip steps 1 and 2 - instead of creating a repository in CodeCommit - you should go ahead and create a repo in Github instead.
 
 
 You should create a repository with the same contents as this repo here: https://github.com/varoonsahgal/sample-aws-ap
