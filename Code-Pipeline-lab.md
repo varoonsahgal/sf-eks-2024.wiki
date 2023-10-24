@@ -1,5 +1,28 @@
-Execute the tutorial at: https://docs.aws.amazon.com/codepipeline/latest/userguide/tutorials-simple-s3.html
+Execute the tutorial at: https://docs.aws.amazon.com/codepipeline/latest/userguide/tutorials-simple-codecommit.html
 
-Note that wherever it says to create a role (in steps 2 and 3) - you do NOT need to do that as I have already created roles with those names for you.
+Please skip steps 1 and 2 - instead of creating a repository in CodeCommit - you should go ahead and create a repo in Github instead.
+
+You should create a repository with the same contents as this repo here: https://github.com/varoonsahgal/sample-aws-ap
+
+
+In `Step 5: Create your first pipeline in CodePipeline`, part 6 - instead of choosing codecommit as the source provider, choose github version 2:
+
+- Make sure that you are logged into Github
+- Then click on the button that says "Connect to Github":
+
+<img width="807" alt="Screen Shot 2023-10-23 at 11 24 44 PM" src="https://github.com/varoonsahgal/cg-edge-2023/assets/25653204/c6eaaf6a-0ee9-428f-97fe-8c53713c1296">
+
+- AWS should auto-detect and connect to your github account
+- You should then see a list of repositories under `Repository name`
+
+- In Step 6 -  `Step 6: Modify code in your CodeCommit repository`, just do part 3 by directly copying the file into your github repository.
+
+
+
+ 
+
+
+
+
 
 Go ahead and complete the optional milestones - 5 and 6 as well.
