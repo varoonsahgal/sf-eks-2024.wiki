@@ -12,6 +12,7 @@ Then, go ahead and run through steps 3-7.  Please be sure to give everything uni
 In `Step 5: Create your first pipeline in CodePipeline`, part 6 - instead of choosing codecommit as the source provider, choose github version 2:
 
 - Make sure that you are logged into Github
+- You will also need to click on the install button to get it connected.
 - Then click on the button that says "Connect to Github":
 
 <img width="807" alt="Screen Shot 2023-10-23 at 11 24 44 PM" src="https://github.com/varoonsahgal/cg-edge-2023/assets/25653204/c6eaaf6a-0ee9-428f-97fe-8c53713c1296">
