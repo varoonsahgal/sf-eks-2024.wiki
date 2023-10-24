@@ -22,7 +22,9 @@ In `Step 5: Create your first pipeline in CodePipeline`, part 6 - instead of cho
 <img width="595" alt="Screen Shot 2023-10-24 at 2 18 34 PM" src="https://github.com/varoonsahgal/cg-edge-2023/assets/25653204/0bcc605a-a951-441f-9654-469058916139">
 
 
-Then, click on your github account - and select the repository that you want to connect.  This is how AWS communicates with Github!:
+Then, click on your github account - and select the repository that you want to connect.  
+This is how AWS communicates with Github!:
+
 <img width="582" alt="Screen Shot 2023-10-24 at 2 19 06 PM" src="https://github.com/varoonsahgal/cg-edge-2023/assets/25653204/4d41d917-559d-441c-b6b6-d6ed0d6d48c1">
 
 - AWS should auto-detect and connect to your github account
