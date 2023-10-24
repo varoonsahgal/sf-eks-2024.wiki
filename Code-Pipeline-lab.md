@@ -34,5 +34,6 @@ This is how AWS communicates with Github!:
 
 - In Step 6 -  `Step 6: Modify code in your CodeCommit repository`, just do part 3 by directly copying the file into your github repository.
 
+Bonus milestone: if you finish early try to modify the repository to build a Docker application.  You can modify the application any way you like.  Create a Dockerfile and add a CodeBuild step to CodePipeline as well.
 
 
