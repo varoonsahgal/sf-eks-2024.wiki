@@ -20,7 +20,8 @@ spec:
   type: NodePort
 ``` 
 
-* Run the command to create a service -  `kubectl apply –f service.yaml`
+* Run the command to create a service -  `kubectl apply -f service.yaml`
+  - note that when you run this command, it's best to type it out as the dash may not transfer over to the clipboard
 * So, our service is exposing our pod, which in turn is running the nginx Docker container.
 * Run the command `kubectl get services` and check the TYPE, CLUSTER-IP and the PORT(S) of the service you created. 
 * Note: TYPE = NodePort, Service Port inside the cluster is 80 which is mapped to 30001 - where it is now exposed! 
