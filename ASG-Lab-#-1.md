@@ -1,8 +1,7 @@
 Execute this lab - please keep all names unique - please do not delete the EC2 instance after you create it:
 
-https://catalog.workshops.aws/general-immersionday/en-US/basic-modules/10-ec2/ec2-linux
+https://catalog.workshops.aws/general-immersionday/en-US/basic-modules/10-ec2/ec2-linux/2-ec2
 
-For the putty step, you can skip that one and the other optional portion as well in the first lab.  
 
 Then go ahead and execute this lab - again keep all names unique please.  You can use either the EC2 instance created earlier OR the EC2 instance you created via CloudFormation - and then create an AMI from either of these for your launch template:
 
