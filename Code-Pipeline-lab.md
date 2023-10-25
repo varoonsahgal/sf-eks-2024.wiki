@@ -2,7 +2,7 @@ Execute the tutorial at: https://docs.aws.amazon.com/codepipeline/latest/usergui
 
 Please ensure you are in the `us-west-2` region as you go through the lab.  You can validate that in the top right corner of the AWS console.
 
-Please skip steps 1 and 2 - instead of creating a repository in CodeCommit - you should go ahead and create a repo in Github instead.
+Please skip steps 1 and 2 - instead of creating a repository in CodeCommit - you should go ahead and create a repo in Github instead.  If you don't have a Github account you will need to setup a personal access token so that you can push from the command line to your Github repository.
 
 
 You should create a repository with the same contents as this repo here: https://github.com/varoonsahgal/sample-aws-ap
@@ -31,8 +31,11 @@ This is how AWS communicates with Github!:
 
 - AWS should auto-detect and connect to your github account
 - You should then see a list of repositories under `Repository name`
+- For the branch name, select `main` - that should be the default branch of your new github repository
 
 - In Step 6 -  `Step 6: Modify code in your CodeCommit repository`, just do part 3 by directly copying the file into your github repository.
+
+
 
 Bonus milestone: if you finish early try to modify the repository to build a Docker application.  You can modify the application any way you like.  Create a Dockerfile and add a CodeBuild step to CodePipeline as well.
 
