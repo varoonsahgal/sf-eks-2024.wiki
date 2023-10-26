@@ -3,6 +3,8 @@
 
 Go ahead and execute this lab - again keep all names unique please and be sure to do everything in the `us-west-2` region as well.  
 
+In the pre-reqs, for step 5c, use t2.micro INSTEAD of m5.large for the instance type.
+
 https://catalog.workshops.aws/general-immersionday/en-US/basic-modules/10-ec2/ec2-auto-scaling/ec2-auto-scaling
 
 
