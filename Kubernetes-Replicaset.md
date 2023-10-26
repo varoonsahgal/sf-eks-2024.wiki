@@ -25,7 +25,7 @@ spec:
 * Create the ReplicaSet with this command - `kubectl apply -f replicaset-app.yaml`
 * Once the ReplicatSet is running, you can check its status - `kubectl get replicaset my-replicaset`
 * Next, you can check the status of the Pods running in the ReplicaSet - `kubectl get Pods` 
-* Try to delete a pod and see what K8s does - it should spin up another pod to replace it.  That's what self-healing is all about! 
+* Try to delete a pod and see what K8s does - run `kubectl delete <full pod name>` it should spin up another pod to replace it.  That's what self-healing is all about! 
 
 
 **Scale Your Application**
