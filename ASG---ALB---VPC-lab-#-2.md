@@ -13,9 +13,7 @@ Some notes:
 - be sure to select auto-assign public IP
 - when creating the IAM Role - add your initials to `SSMInstanceProfile`
 
-and then please execute this tutorial as well:
 
-https://catalog.workshops.aws/general-immersionday/en-US/advanced-modules/compute
 
 
 `
