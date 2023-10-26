@@ -1,7 +1,7 @@
 
 
 
-Go ahead and execute this lab - again keep all names unique please and be sure to do everything in the `us-west-2` region as well.  
+Go ahead and execute this lab - again keep all names unique please and be sure to do everything in the `us-west-2` region as well.  Be sure to use the default VPC for everything.
 
 In the pre-reqs, for step 5c, use t2.micro INSTEAD of m5.large for the instance type.
 
