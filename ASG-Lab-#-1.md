@@ -5,6 +5,8 @@ Go ahead and execute this lab - again keep all names unique please and be sure t
 
 In the pre-reqs, for step 5c, use t2.micro INSTEAD of m5.large for the instance type.
 
+In step 2 (Launch Template), please go ahead and create a new key pair with all the defaults
+
 https://catalog.workshops.aws/general-immersionday/en-US/basic-modules/10-ec2/ec2-auto-scaling/ec2-auto-scaling
 
 When creating an ASG, part 3 (Configure advanced options) - just go with the default for VPC lattice ( we do NOT need it):
