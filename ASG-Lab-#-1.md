@@ -1,7 +1,7 @@
 
 
 
-Go ahead and execute this lab - again keep all names unique please.  
+Go ahead and execute this lab - again keep all names unique please and be sure to do everything in the `us-west-2` region as well.  
 
 https://catalog.workshops.aws/general-immersionday/en-US/basic-modules/10-ec2/ec2-auto-scaling/ec2-auto-scaling
 
