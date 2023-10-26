@@ -1,7 +1,7 @@
 
 Run through this lab and the optional section on VPC endpoints as well:
 
-https://catalog.workshops.aws/general-immersionday/en-US/advanced-modules/network
+https://catalog.workshops.aws/general-immersionday/en-US/basic-modules/20-vpc/vpc
 
 Some notes:
 
