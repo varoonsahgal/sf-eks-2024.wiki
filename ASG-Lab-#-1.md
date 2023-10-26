@@ -7,6 +7,10 @@ In the pre-reqs, for step 5c, use t2.micro INSTEAD of m5.large for the instance 
 
 https://catalog.workshops.aws/general-immersionday/en-US/basic-modules/10-ec2/ec2-auto-scaling/ec2-auto-scaling
 
+When creating an ASG, part 3 (Configure advanced options) - just go with the default for VPC lattice ( we do NOT need it):
+
+<img width="775" alt="Screen Shot 2023-10-26 at 10 47 45 AM" src="https://github.com/varoonsahgal/cg-edge-2023/assets/25653204/819d3c7f-7a73-4c7d-9659-83a878594e44">
+
 
 Diagrams explaining what we did:
 
