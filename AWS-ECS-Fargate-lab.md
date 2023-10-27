@@ -1,7 +1,7 @@
 # Overview
-We will take the Apache httpd Docker image and deploy it to ECS.
+We will take the `wordpress` Docker image and deploy it to ECS.
 
-You can pull it to your VM if you don't already have it via `docker pull httpd`.  Then in the instructions below where we ask you to tag the image with the URI - use the httpd image you just pulled.
+You can pull it to your VM if you don't already have it via `docker pull wordpress`.  Then in the instructions below where we ask you to tag the image with the URI - use the wordpress image you just pulled.
 
 
 # Creating a private repository:
