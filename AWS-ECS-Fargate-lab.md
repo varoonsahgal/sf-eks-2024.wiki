@@ -6,7 +6,7 @@ You can pull it to your VM if you don't already have it via `docker pull httpd`.
 
 # Creating a private repository:
 
-Navigate to the ECR service in the AWS console.  Click on the `Create Repository` button.
+Navigate to the ECR service in the AWS console.  Please be sure to be in the `us-west-2` region:  Click on the `Create Repository` button.
 
 
 Be sure that Private is selected, and leave all the defaults alone on this page - except add a repository name with your breakout room number:
