@@ -85,7 +85,7 @@ Enter in a Task definition family name such as group1_task. Next, set up the con
 <img width="709" alt="Screen Shot 2023-03-06 at 9 39 14 AM" src="https://user-images.githubusercontent.com/25653204/223141800-6c69cc3b-f714-4b06-bd13-0bdf0277f963.png">
 
 
-Finally open the environment variables section and create a variable PORT with the value of 80. This will tell our application that it should listen for requests on that port, which makes sense as its the standard HTTP port:
+Finally click on the environment variables section and create a variable PORT with the value of 80. This will tell our application that it should listen for requests on that port, which makes sense as its the standard HTTP port:
 
 <img width="722" alt="Screen Shot 2023-03-06 at 9 42 38 AM" src="https://user-images.githubusercontent.com/25653204/223142719-7307f79a-ed04-4746-b2d8-f13cf361cea6.png">
 
