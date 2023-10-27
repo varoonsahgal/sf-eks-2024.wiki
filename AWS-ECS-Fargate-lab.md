@@ -6,6 +6,8 @@ You can pull it to your VM if you don't already have it via `docker pull wordpre
 
 # Creating a private repository:
 
+First off, be sure to get your updated AWS credentials from the instructor.  Login to the terminal on your virtual machines with `aws configure` and validate with `aws sts get-caller-identity`.
+
 Navigate to the ECR service in the AWS console.  Please be sure to be in the `us-west-2` region:  Click on the `Create Repository` button.
 
 
