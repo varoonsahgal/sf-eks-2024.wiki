@@ -6,15 +6,14 @@ You can pull it to your VM if you don't already have it via `docker pull httpd`.
 
 # Creating a private repository:
 
-Navigate to the ECR service in the AWS console.
+Navigate to the ECR service in the AWS console.  Click on the `Create Repository` button.
 
-Be sure that Private is selected and click the orange button that says create repository:
 
-<img width="1407" alt="Screen Shot 2023-03-05 at 7 27 22 PM" src="https://user-images.githubusercontent.com/25653204/222996654-4f950ad5-8fbd-4a6e-864a-2e689741bdae.png">
+Be sure that Private is selected, and leave all the defaults alone on this page - except add a repository name with your breakout room number:
 
-Leave all the defaults alone on the next page - except add a repository name with your breakout room number:
 
-<img width="977" alt="Create repository" src="https://user-images.githubusercontent.com/25653204/222996668-1f5d8de5-cb1c-447c-8f13-5f3059422144.png">
+<img width="958" alt="Screen Shot 2023-10-26 at 8 36 42 PM" src="https://github.com/varoonsahgal/cg-edge-2023/assets/25653204/ca7f36c0-154f-4ce6-9bdc-8d41c14af170">
+
 
 
 Once your private repository has been created, we'll be taken back to the management page for our repository. You'll notice that our repository has been given a URI. We'll use this value to tell Docker where it should upload your container image.
