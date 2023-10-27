@@ -99,10 +99,8 @@ Finally click on the environment variables section and create a variable PORT wi
 
 <img width="722" alt="Screen Shot 2023-03-06 at 9 42 38 AM" src="https://user-images.githubusercontent.com/25653204/223142719-7307f79a-ed04-4746-b2d8-f13cf361cea6.png">
 
-Go ahead and hit next.
+You can leave all of the other defaults alone and go ahead and hit Create.
 
-
-Leave all the defaults alone on this page.  Go ahead and hit next and on the next page hit Create.
 
 
 # Running our container
