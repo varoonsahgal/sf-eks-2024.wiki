@@ -5,13 +5,7 @@ https://catalog.workshops.aws/general-immersionday/en-US/basic-modules/20-vpc/vp
 
 Some notes:
 
-- In step 4 where it asks you to create a NAT gateways - please do NOT do that - please select "None" for NAT gateway since we are limited to 5 NAT gateways per account we will not be able to do that one
-- when creating the ec2 instance, remember to add your name to make it unique
-- please be sure to create all resources in the us-west-2 region (even if instructions say otherwise)
-- when using your the VPC that you created in part 1 for the EC2 lab (part 2), be sure to use the public subnet (not private!)
-- For the security group name and description, you can just put in "your initials - web server"
-- be sure to select auto-assign public IP
-- when creating the IAM Role - add your initials to `SSMInstanceProfile`
+- For the last step (VPC flow logs), you will need to open up the cloud formation template and edit lines 115 and 143 to make the names unique and then re-upload it (if you do not do this you will run into errors in CloudFormation)
 
 
 
