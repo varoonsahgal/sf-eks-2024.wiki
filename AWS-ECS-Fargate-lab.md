@@ -111,7 +111,7 @@ Now that we have a Task, we can now launch it in our Cluster - note that it does
 
 <img width="1566" alt="Screen Shot 2023-03-06 at 9 53 58 AM" src="https://user-images.githubusercontent.com/25653204/223145758-ba7cdbb6-6416-48c9-8d9e-33a0ead413a7.png">
 
-In the next page, you can leave all the configuration options as their defaults. 
+In the next page, select your team's cluster name, and you can leave all the other configuration options as their defaults. 
 
 Go ahead and click create on the bottom.
 
