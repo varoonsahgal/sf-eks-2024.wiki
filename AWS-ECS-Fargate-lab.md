@@ -63,8 +63,9 @@ In order to deploy our container, we need a cluster of computers to run it on. T
 Head to the [Amazon ECS Management Console ](https://console.aws.amazon.com/ecs/v2/clusters?region=us-west-2) and click "Create Cluster".
 
 
-Put in a name for the cluster - like "Group1-cluster"
+Put in a name for the cluster - like "Group1-cluster", and go forward with the defaults.
 
+<! --
 Under networking, go ahead and select the default VPC and select 2 subnets since we are just doing a training exercises (note that multiple subnets are for redundancy as they live in different availability zones).
 
 Basically, by splitting across multiple subnets, during an outage load can be shifted to launch containers entirely in other subnets (assuming they're in different AZs). This is generally encouraged for all services that support multiple availability zones:
@@ -74,8 +75,9 @@ Basically, by splitting across multiple subnets, during an outage load can be sh
 
 On the next view, we're asked why type of cluster template we would like to use. As we're going to be using Fargate to deploy our application, we only need the simplest of clusters, so select "Networking Only" and then click "Next Step"
 
+-->
 
-After our cluster has been deployed, you'll be able to see it's managment page. At the moment, it's not doing very much at all, but now's the time where we put our container image to use.
+After your cluster has been deployed, you'll be able to see it's management page. At the moment, it's not doing very much at all, but now's the time where we put our container image to use.
 
 
 ## Creating a Task definition
