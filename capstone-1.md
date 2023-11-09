@@ -120,7 +120,7 @@ CMD ["npm", "start"]
 
 * Now it is time we push our container to a container registry service — in this case, we will use AWS ECR.
 * Instead of using the AWS UI, we will use terraform to create our repository.
-* In the same directory as the Dockerfile (under `to-do-things`), create a file called main.tf. Populate your file with the following commented code by adding your access and secret keys 
+* In the same directory as the Dockerfile (under `to-do-things`), create a file called main.tf. Populate your file with the following commented code by adding your access and secret keys  - this code will create an ECR repository that will house our Docker image
 ```
 terraform {
   required_providers {
@@ -164,7 +164,7 @@ resource "aws_ecr_repository" "my_first_ecr_repo" {
 **Step 4. Create the AWS ECS Cluster**
 
 * Now, let’s move over to creating the AWS Elastic Container Service(ECS) and click Clusters to create a new cluster for usage. You should see the empty page on the console.
-* Next, add this code to your terraform file and redeploy your infrastructure with `terraform apply`
+* Next, add this code to the bottom of your main.tf terraform file and redeploy your infrastructure with `terraform apply`
 ```
 resource "aws_ecs_cluster" "my_cluster" {
   name = "my-cluster" # Naming the cluster
