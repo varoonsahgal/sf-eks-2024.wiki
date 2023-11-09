@@ -79,8 +79,8 @@ We would be following the steps as mentioned below in order so that we would be 
 * Next, create an npm project: `cd to-do-things`
 * Install all the pre-requisite Node packages: `npm install`
 * Run the React web application `npm start`
-* You should see your app at `http://localhost:3000/:`
-* Our app can be accessed using the public IP. But we will look into that later. Do a Ctrl+c to exit. 
+* If you are running these instructions on your VM, you should see your app at `http://localhost:8080/ - note that you will NOT be able to see the application running yet if you are on Cloud9`
+* Our app can be accessed using the public IP if you are on Cloud9. But we will look into that later. Do a Ctrl+c to exit. 
 * _If you are interested to see the mock React App and it's output - perform all the above mentioned steps(Cloning the React Web Application) on your training VM._
 
 **Step 2. Dockerize the React App**
