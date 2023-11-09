@@ -85,7 +85,7 @@ We would be following the steps as mentioned below in order so that we would be 
 
 **Step 2. Dockerize the React App**
 
-* To "Dockerize" your application, you will create a Dockerfile in your project directory and populate it with the following code.  Create the file with the name `Dockerfile` and put it at the root of the repository - in the `to-do-things` directory at the same level as the `node_modules` folder: 
+* To "Dockerize" your application, you will create a Dockerfile in your project directory and populate it with the following code.  Create the file with the name `Dockerfile` and put it at the root of the repository you just cloned - in the `to-do-things` directory at the same level as the `node_modules` folder: 
 
 > **Note - you can make changes to adjust to latest versions and if the pull rate limit is exhausted then try replacing the base image** 
 > `FROM node:13.12.0-alpine` to `FROM public.ecr.aws/docker/library/node:16.18.1-alpine`
