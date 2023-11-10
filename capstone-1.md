@@ -7,7 +7,7 @@ In this project, we would be working on a pre-developed React Application, which
 
 We will be working on how to move the todo list application over to the AWS ECS container service by building a Docker Image and moving it to the AWS Elastic Container Registry service.
 
-Make sure to provide unique name to every resource - feel free to edit the configuration files if needed
+**Please sure to provide unique name to every resource - the code we give you uses sample name.  You can assign your group a unique name if you like and use that name consistently to ensure there's no naming conflicts between groups**
 
 ### Overview and Steps To be Followed
 
