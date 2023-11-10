@@ -11,7 +11,7 @@ Make sure to provide unique name to every resource - feel free to edit the confi
 
 ### Overview and Steps To be Followed
 
-> Note that Node.js and Terraform should both come pre-installed in Cloud9 so you should not need to install these things (but just in case you were curious and need to run these commands elsewhere, we left the instructions here)
+> Note that Node.js and Terraform should both come pre-installed in Cloud9 so you should not need to install these things (but just in case you were curious and need to run these commands elsewhere, we left the instructions here).  You can go ahead and skip to step 0.
 * Next, install nodejs on your cloud9 instance by running the following command:
 
 <!--- 
@@ -71,6 +71,9 @@ We would be following the steps as mentioned below in order so that we would be 
 * Create an AWS ECS task.
 * Create an AWS ECS service.
 * Create an elastic load balancer for traffic balancing.
+
+**Step 0. Viewing the application**
+The first thing we want to do is view the application running locally on our virtual machine.  The instructor will demo how to do this.
 
 **Step 1. Cloning the Todo Web Application on the cloud9 machine**
 
