@@ -120,7 +120,8 @@ CMD ["npm", "start"]
 
 * Now it is time we push our container to a container registry service — in this case, we will use AWS ECR.
 * Instead of using the AWS UI, we will use terraform to create our repository.
-* In the same directory as the Dockerfile (under `to-do-things`), create a file called main.tf. Populate your file with the following commented code by adding your access and secret keys  - this code will create an ECR repository that will house our Docker image
+* In the same directory as the Dockerfile (under `to-do-things`), create a file called main.tf. Populate your file with the following code by adding your access and secret keys  - this code will create an ECR repository that will house our Docker image.
+* Also, for the name of the repository name it something unique like `group5-ecr-repo`
 ```
 terraform {
   required_providers {
