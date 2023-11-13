@@ -87,7 +87,7 @@ Note: Make sure that your client-side code is correctly sending the "Origin" hea
 # A note on Terraform
 Once you create your Terraform files, note that it is possible to automate Terraform being applied via your CI/CD pipeline.
 
-Here is a sample buildspec.yaml file (for Codebuild that would install and run Terraform on the build machine:
+Here is a sample buildspec.yaml file (for AWS Codebuild) that would install and run Terraform on the build machine:
 
 ```
 version: 0.2
