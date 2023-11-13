@@ -49,7 +49,10 @@ Then, connect the application to the API Gateway URL in part 1.
 For the React application, you will just have to update the endpoint on line 10 here: https://github.com/neerajk555/react-new-todo/blob/main/src/components/PersonList.js and replace that endpoint with whatever is generated via AWS API gateway.
 
 
-2.5 Create a Dockerfile for the sample application. Start setting up your CI/CD pipeline using Codebuild and Codepipeline.
+2.5 Create a Dockerfile for the sample application.  Build the Docker image and run the Docker image locally and make sure it works.  You can use Capstone 1 to help you out with this process. 
+
+Then, start setting up your CI/CD pipeline using Codebuild and Codepipeline.
+
 3. Get ECS to work through the AWS console (manually). 
 4. Get your containers to run successfully on the cloud. 
 5. Document all your challenges as you go through this and please take screenshots. 
