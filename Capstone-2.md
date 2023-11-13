@@ -36,7 +36,18 @@
 ## Goals in order:
 
 1. Get the serverless stack up and running - including your lambda, s3 bucket + API gateway.  Note that we have a guide to help you setup your API gateway + Lambda stack - in that guide there is a deliberate error that you will run into.  You should be able to troubleshoot and fix!
-2. Create a Dockerfile for the sample application. Start setting up your CI/CD pipeline using Codebuild and Codepipeline.
+2. Run the application locally to see what's inside in your VM use `npm install` and `npm start`.  On your VM's change the default node version to 16 by doing this:
+
+```
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.3/install.sh | bash
+. ~/.nvm/nvm.sh
+nvm install 16
+```
+
+Then, connect the application to the API Gateway URL in part 1. 
+
+
+2.5 Create a Dockerfile for the sample application. Start setting up your CI/CD pipeline using Codebuild and Codepipeline.
 3. Get ECS to work through the AWS console (manually). 
 4. Get your containers to run successfully on the cloud. 
 5. Document all your challenges as you go through this and please take screenshots. 
