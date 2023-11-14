@@ -36,13 +36,15 @@
 ## Goals in order:
 
 1. Get the serverless stack up and running - including your lambda, s3 bucket + API gateway.  Note that we have a guide to help you setup your API gateway + Lambda stack - in that guide there is a deliberate error that you will run into.  You should be able to troubleshoot and fix!
-2. Run the application locally to see what's inside in your VM use `npm install` and `npm start`.  On your VM's change the default node version to 16 by doing this:
+2.  On your VM's change the default node version to 16 by doing this:
 
 ```
 curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.3/install.sh | bash
 . ~/.nvm/nvm.sh
 nvm install 16
 ```
+
+Run the application locally to see what's inside in your VM use `npm install` and `npm start`
 
 Then, connect the application to the API Gateway URL in part 1. 
 
