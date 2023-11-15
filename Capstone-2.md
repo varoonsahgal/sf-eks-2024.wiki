@@ -55,7 +55,9 @@ For the React application, you will just have to update the endpoint on line 10 
 
 Then, start setting up your CI/CD pipeline using Codebuild and Codepipeline.
 
-3. Get ECS to work through the AWS console (manually). 
+
+
+3. Get ECS to work through the AWS console (manually). You will need to use Codedeploy to deploy your Docker image to ECS - set this up as part of Codepipeline.
 4. Get your containers to run successfully on the cloud. 
 5. Document all your challenges as you go through this and please take screenshots. 
 
