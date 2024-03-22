@@ -138,8 +138,6 @@ terraform {
 # Configure the AWS Provider
 provider "aws" {
     region="us-west-2"
-    access_key = "replace your key"
-    secret_key = "replace your key"
 }
 
 resource "aws_ecr_repository" "my_first_ecr_repo" {
