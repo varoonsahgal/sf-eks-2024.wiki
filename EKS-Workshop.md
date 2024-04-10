@@ -8,5 +8,5 @@ https://www.eksworkshop.com/docs/introduction/setup/your-account/
 * In this step https://www.eksworkshop.com/docs/introduction/setup/your-account/, When running this command: `aws cloudformation describe-stacks --stack-name eks-workshop-ide \
     --query 'Stacks[0].Outputs[?OutputKey==`Cloud9Url`].OutputValue' --output text` - be sure to change the stack name to something unique.  Like, `eks-workshop-<your-first-initial-last-name-here>`
 
-* When querying for your CF name, replace the stack name with the name you used when you last created the stack, specifically in this command:  `aws cloudformation describe-stacks --stack-name eks-workshop-ide \
+* When querying for your Cloud9 name, replace the stack name with the name you used when you last created the stack, specifically in this command:  `aws cloudformation describe-stacks --stack-name eks-workshop-ide \
     --query 'Stacks[0].Outputs[?OutputKey==`Cloud9Url`].OutputValue' --output text`
