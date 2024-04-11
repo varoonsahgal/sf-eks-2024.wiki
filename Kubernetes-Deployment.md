@@ -51,7 +51,7 @@ Age: ## Shows the duration the application has been running
 * Check the Pod status to confirm if the desired number of Pods are running - `kubectl get pods` 
 * To delete one of the instances of the Pod - `kubectl delete pod/podname`
 * Check if it has been deleted `kubectl get pods`
-* As you would see, three instances of Pod are running while the old ones have already been terminated or deleted. 
+* As you would see, five instances of Pod are running while the old ones have already been terminated or deleted. 
 * This was made possible with the help of ReplicaSet. 
 * One of the importance of ReplicaSet in a Deployment is to ensure that the desire instances of a Pod are up-to-date and are continually running on the cluster. 
 * The number of running instances depends on the ReplicaSet value declared in the YAML manifest file.
