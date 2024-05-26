@@ -4,6 +4,19 @@ Be sure that you are in the `us-west-2` region.
 
 Then, **instead** of Cloudshell, you will run the commands inside the terminal window of your virtual machine - where you should already be authenticated with the AWS CLI.  
 
+Before running this command: `aws cloudformation deploy --stack-name eks-workshop-ide \
+    --template-file ./eks-workshop-ide-cfn.yaml \
+    --parameter-overrides RepositoryRef=stable \
+    --capabilities CAPABILITY_NAMED_IAM`
+
+Be sure to change the stack-name to something unique - like `<your-name>-eks-workshop-ide` - this is because we are using a shared account we will run into naming conflicts.
+
+
+Also, be sure to be consistent with the stack name that you used for this command as well:
+
+`aws cloudformation describe-stacks --stack-name eks-workshop-ide \
+    --query 'Stacks[0].Outputs[?OutputKey==`Cloud9Url`].OutputValue' --output text`
+
 What do these commands do?  They setup a Cloud9 instance, which is basically an IDE in the AWS cloud that we will use to run through various exercises.
 
 2. Once your Cloud9 instance is ready, you can then use eksctl to setup a cluster: https://www.eksworkshop.com/docs/introduction/setup/your-account/using-eksctl.  Eksctl is an IaC tool that is written in Go and uses CloudFormation (which is IaC that is AWS-native unlike Terraform which can be used with any cloud provider) behind the scenes.
