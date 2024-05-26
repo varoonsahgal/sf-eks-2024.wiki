@@ -1,0 +1,15 @@
+1. Navigate here: https://www.eksworkshop.com/docs/introduction/setup/your-account/
+
+Be sure that you are in the `us-west-2` region.
+
+Then, **instead** of Cloudshell, you will run the commands inside the terminal window of your virtual machine - where you should already be authenticated with the AWS CLI.  
+
+What do these commands do?  They setup a Cloud9 instance, which is basically an IDE in the AWS cloud that we will use to run through various exercises.
+
+2. Once your Cloud9 instance is ready, you can then use eksctl to setup a cluster: https://www.eksworkshop.com/docs/introduction/setup/your-account/using-eksctl.  Eksctl is an IaC tool that is written in Go and uses CloudFormation (which is IaC that is AWS-native unlike Terraform which can be used with any cloud provider) behind the scenes.
+
+It will take about 20 minutes for your cluster to become ready, so we will do something in the meantime instead of waiting for our cluster creation to complete.
+
+**Note - please be sure NOT to run through the cleanup steps on that page, as that is something we will do at the end of the class!**
+
+
