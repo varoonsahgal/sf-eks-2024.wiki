@@ -19,7 +19,12 @@ Also, be sure to be consistent with the stack name that you used for this comman
 
 What do these commands do?  They setup a Cloud9 instance, which is basically an IDE in the AWS cloud that we will use to run through various exercises.
 
-2. Once your Cloud9 instance is ready, you can then use eksctl to setup a cluster: https://www.eksworkshop.com/docs/introduction/setup/your-account/using-eksctl.  Eksctl is an IaC tool that is written in Go and uses CloudFormation (which is IaC that is AWS-native unlike Terraform which can be used with any cloud provider) behind the scenes.
+2. Once your Cloud9 instance is ready, you can then use eksctl to setup a cluster: https://www.eksworkshop.com/docs/introduction/setup/your-account/using-eksctl.  
+
+**Important!:** Before running this command `export EKS_CLUSTER_NAME=eks-workshop`, change the cluster name to something unique since we are in a shared account - you can put your name in front, so something like this would work: `export EKS_CLUSTER_NAME=<yourname>-eks-workshop`.
+
+
+Eksctl is an IaC tool that is written in Go and uses CloudFormation (which is IaC that is AWS-native unlike Terraform which can be used with any cloud provider) behind the scenes.
 
 It will take about 20 minutes for your cluster to become ready, so we will do something in the meantime instead of waiting for our cluster creation to complete.
 
