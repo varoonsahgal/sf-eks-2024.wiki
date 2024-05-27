@@ -49,7 +49,7 @@ The second is the instance type.  Note that we are also giving it a tag so that 
 Let's see how to install and apply the Terraform files so that we can create an EC2 resource via Terraform.
 Here are the steps to take:
 
-1. Go ahead and spin up an EC2 instance - you don't need SSH keys as you can simply use EC2 Instance Connect instead of SSH-ing.  On your EC2 instance, configure your credentials for AWS CLI. Execute: 
+1. Go ahead and do this lab in your virtual machine (datacouch)<!--spin up an EC2 instance you don't need SSH keys as you can simply use EC2 Instance Connect instead of SSH-ing.  On your EC2 instance, configure your credentials for AWS CLI. Execute: -->
 
 
 ```console
@@ -58,13 +58,13 @@ Specify the Access Key ID & Secret Access Key from the file you have.
 Specify us-west-2 for region.
 Specify json for output format. 
 ```
-6. Do the necessary setup on the Public EC2 instance to run Terraform code.  
+2. Do the necessary setup to run your Terraform code.  
 
 **Note that when you download the main.tf file you will have to change the AMI to match an AMI ID that already exists - you can find AMIs under EC2 in the AWS console.  Also, you can use an editor like vi or nano from within the EC2 instance.** 
 
 Go ahead and execute the following: 
 
-```console
+<!--
 aws sts get-caller-identity
 
 sudo yum install -y yum-utils
@@ -78,6 +78,11 @@ terraform -help
 terraform -install-autocomplete
 
 source ~/.bashrc
+
+-->
+
+```console
+
 
 mkdir tf-lab
 
@@ -104,7 +109,7 @@ The terraform init command initializes a working directory containing configurat
 
 And finally, the terraform apply command executes the actions proposed in a Terraform plan to create, update, or destroy infrastructure.  In our case, we are clearly creating infrastructure
 
-7. Verify the created resource in the AWS management console by navigating to the EC2 service in your web browser. Congrats! You have now seen IaC in action and have visual confirmation that a resource was actually created by looking at the AWS console.
+7. Verify the created resource in the AWS management console. Congrats! You have now seen IaC in action and have visual confirmation that a resource was actually created by looking at the AWS console.
 8. Now destroy this resource. Execute:
 
 ```console
