@@ -60,7 +60,7 @@ Specify json for output format.
 ```
 2. Do the necessary setup to run your Terraform code.  
 
-**Note that when you download the main.tf file you will have to change the AMI to match an AMI ID that already exists - you can find AMIs under EC2 in the AWS console.  Also, you can use an editor like vi or nano from within the EC2 instance.** 
+**Note that when you download the main.tf file you will have to change the AMI to match an AMI ID that already exists - you can find AMIs under EC2 in the AWS console.  Also, you can use the VSCode editor in your datacouch machine.** 
 
 Go ahead and execute the following: 
 
