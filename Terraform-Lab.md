@@ -3,7 +3,7 @@ Here's an overview of the lab:
 
 <img width="588" alt="Screen Shot 2023-01-09 at 1 32 33 AM" src="https://user-images.githubusercontent.com/25653204/211251969-7fa5c3a7-f0d4-4f94-8059-72cec766e262.png">
 
-## Part 1 - Install Terraform and Create Resources on AWS
+## Part 1 - Create Resources on AWS
 
 Our goal is to create an EC2 instance using Terraform to see how IaC with Terraform works.
 
