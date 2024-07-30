@@ -60,7 +60,7 @@ Specify json for output format.
 ```
 2. Do the necessary setup to run your Terraform code.  
 
-**Note that when you download the main.tf file you will have to change the AMI to match an AMI ID that already exists - you can find AMIs under EC2 in the AWS console.  Also, you can use the VSCode editor in your datacouch machine.** 
+**Note that when you download the main.tf file you will have to change the AMI to match an AMI ID that already exists - you can find AMIs under EC2 in the AWS console.  You will also run into an error with subnets.  To fix that one, you can add a subnet id to the resource - you can add this section `subnet_id   = <replace with actual subnet-id` Also, you can use the VSCode editor in your datacouch machine.** 
 
 Go ahead and execute the following: 
 
