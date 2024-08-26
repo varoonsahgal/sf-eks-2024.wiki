@@ -1,3 +1,25 @@
+1. First off, we will setup a virtual machine which comes with a lot of software including the AWS CLI, Helm, Terraform, Minikube, and Docker.
+Open an incognito window in Chrome, and navigate to `https://labs.datacouch.io/pluralsight/`.  Be sure to `allow` the clipboard access when asked so that you can copy between your host machine and the virtual machine. 
+
+2. Log in to the virtual machine with credentials from the instructor.
+
+3.  Next, we will authenticate the VM with our AWS credentials so that it can communicate with our AWS accounts. Open up a terminal window and then type `aws configure`.  Then it will prompt you for an access key and secret access - the instructor will provide those things.  After, it will ask you for the region, which is `us-west-2` and then output format, which is `json`.
+
+**Please be sure to store your aws access keys somewhere locally like notepad - you never want to store your aws keys in a public place like Github **
+
+4. Now, we have authenticated, but how do we validate that it actually worked?  For this you can run:
+
+```shell
+aws sts get-caller-identity
+```
+
+This command will tell you if you have successfully authenticated and will respond with a JSON response with your AWS id.
+
+5. 
+
+
+
+
 1. Navigate here: https://www.eksworkshop.com/docs/introduction/setup/your-account/
 
 Be sure that you are in the `us-west-2` region.
