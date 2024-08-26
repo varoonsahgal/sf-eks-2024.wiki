@@ -15,16 +15,18 @@ aws sts get-caller-identity
 
 This command will tell you if you have successfully authenticated and will respond with a JSON response with your AWS id.
 
-5. 
 
 
 
+# Setting up an EKS Cluster
 
-1. Navigate here: https://www.eksworkshop.com/docs/introduction/setup/your-account/
 
-Be sure that you are in the `us-west-2` region.
+5. Navigate here: https://www.eksworkshop.com/docs/introduction/setup/your-account/
 
-Then, **instead** of Cloudshell, you will run the commands inside the terminal window of your Pluralsight virtual machine - where you should already be authenticated with the AWS CLI.  
+Also, you should have your Pluralsight virtual machine open.  You will run the commands inside a terminal window in the VM.
+
+
+**Instead** of Cloudshell, you will run the commands inside a terminal window of your Pluralsight virtual machine - where you should already be authenticated with the AWS CLI.  
 
 Before running this command: `aws cloudformation deploy --stack-name eks-workshop-ide \
     --template-file ./eks-workshop-ide-cfn.yaml \
@@ -41,7 +43,7 @@ Also, be sure to be consistent with the stack name that you used for this comman
 
 What do these commands do?  They setup a Cloud9 instance, which is basically an IDE in the AWS cloud that we will use to run through various exercises.
 
-2. Once your Cloud9 instance is ready, you can then use eksctl to setup a cluster: https://www.eksworkshop.com/docs/introduction/setup/your-account/using-eksctl.  
+6. Once your Cloud9 instance is ready, you can then use eksctl to setup a cluster: https://www.eksworkshop.com/docs/introduction/setup/your-account/using-eksctl.  
 
 **Important!:** Before running this command `export EKS_CLUSTER_NAME=eks-workshop`, change the cluster name to something unique since we are in a shared account - you can put your name in front, so something like this would work: `export EKS_CLUSTER_NAME=<yourname>-eks-workshop`.
 
