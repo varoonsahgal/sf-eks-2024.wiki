@@ -5,7 +5,7 @@ Open an incognito window in Chrome, and navigate to `https://labs.datacouch.io/p
 
 3.  Next, we will authenticate the VM with our AWS credentials so that it can communicate with our AWS accounts. Open up a terminal window and then type `aws configure`.  Then it will prompt you for an access key and secret access - the instructor will provide those things.  After, it will ask you for the region, which is `us-west-2` and then output format, which is `json`.
 
-**Please be sure to store your aws access keys somewhere locally like notepad - you never want to store your aws keys in a public place like Github **
+**Please be sure to store your aws access keys somewhere locally like notepad - you never want to store your aws keys in a public place like Github**
 
 4. Now, we have authenticated, but how do we validate that it actually worked?  For this you can run:
 
