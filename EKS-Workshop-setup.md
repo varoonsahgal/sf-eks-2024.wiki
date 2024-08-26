@@ -2,7 +2,7 @@
 
 Be sure that you are in the `us-west-2` region.
 
-Then, **instead** of Cloudshell, you will run the commands inside the terminal window of your virtual machine - where you should already be authenticated with the AWS CLI.  
+Then, **instead** of Cloudshell, you will run the commands inside the terminal window of your Pluralsight virtual machine - where you should already be authenticated with the AWS CLI.  
 
 Before running this command: `aws cloudformation deploy --stack-name eks-workshop-ide \
     --template-file ./eks-workshop-ide-cfn.yaml \
