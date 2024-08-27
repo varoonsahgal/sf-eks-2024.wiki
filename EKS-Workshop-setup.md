@@ -23,6 +23,22 @@ This command will tell you if you have successfully authenticated and will respo
 
 5. Navigate here: https://www.eksworkshop.com/docs/introduction/setup/your-account/
 
+Then, click on the link that says "Launch" next to the `us-west-2` region.  
+
+Then, a form will pop up that looks like this:
+ 
+<img width="999" alt="Screenshot 2024-08-27 at 2 47 44 PM" src="https://github.com/user-attachments/assets/ceca4799-c087-41e3-a1e6-cacde2245a52">
+
+You will only need to change 2 fields - leave all the other defaults alone:
+
+1. For the Stack name, go ahead and append in a unique name with your first initial and last name and then some numbers - for example - `eks-workshop-ide-jsmith292`.
+
+2. And, for the Cloud9Subnet put in `subnet-04834d1492bb1e3b1`.
+
+Then, check the box on the bottom and Create the stack.
+
+<!--
+
 Also, you should have your Pluralsight virtual machine open.  You will run the commands inside a terminal window in the VM.
 
 
@@ -53,5 +69,5 @@ Eksctl is an IaC tool that is written in Go and uses CloudFormation (which is Ia
 It will take about 20 minutes for your cluster to become ready, so we will do something in the meantime instead of waiting for our cluster creation to complete.
 
 **Note - please be sure NOT to run through the cleanup steps on that page, as that is something we will do at the end of the class!**
-
+-->
 
