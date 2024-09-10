@@ -31,9 +31,9 @@ Then, a form will pop up that looks like this:
 
 You will only need to change 2 fields - leave all the other defaults alone:
 
-1. For the Stack name, go ahead and append in a unique name with your first initial and last name and then some numbers - for example - `eks-workshop-ide-jsmith292`.
+1. For the `Stack name`, go ahead and append in a unique name with your first initial and last name and then some numbers - for example - `eks-workshop-ide-jsmith292`.
 
-2. And, for the Cloud9Subnet put in `subnet-04834d1492bb1e3b1`.
+2. And, for the `Cloud9Subnet` put in `subnet-0d4c33c776b862cde`.
 
 Then, check the box on the bottom and Create the stack.
 
