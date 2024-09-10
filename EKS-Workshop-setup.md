@@ -35,7 +35,11 @@ You will only need to change 2 fields - leave all the other defaults alone:
 
 2. And, for the `Cloud9Subnet` put in `subnet-0d4c33c776b862cde`.
 
-Then, check the box on the bottom and Create the stack.
+Then, check the box on the bottom and Create the stack - the bottom should look something like this:
+
+
+
+<img width="815" alt="Screenshot 2024-09-10 at 9 46 48 AM" src="https://github.com/user-attachments/assets/4e0a9749-6e17-4271-a7da-ce318ca71430">
 
 <!--
 
