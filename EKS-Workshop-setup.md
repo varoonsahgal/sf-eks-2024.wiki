@@ -43,9 +43,11 @@ Then, check the box on the bottom and Create the stack - the bottom should look 
 
 3.  You will then see a couple of CloudFormation stacks that will take about 5 minutest to create the IDE that we will later use to create clusters.  To find the link to the cloud 9 IDE, follow the instructions further down here: https://www.eksworkshop.com/docs/introduction/setup/your-account/
 
-4. Once you have the link to your Cloud9 IDE, you can now create an EKS cluster.  We will use eksctl to create the EKS cluster per the instructions here: https://www.eksworkshop.com/docs/introduction/setup/your-account/using-eksctl
+4. Once you have the link to your Cloud9 IDE, you can now create an EKS cluster inside your Cloud9 IDE.  We will use eksctl to create the EKS cluster per the instructions here: https://www.eksworkshop.com/docs/introduction/setup/your-account/using-eksctl
 
-> [!IMPORTANT]  When setting up the Cluster name, be sure to change it to something unique - so do NOT run this command: `export EKS_CLUSTER_NAME=eks-workshop`.  INSTEAD, you will want to name the cluster something unique, so this is an example: `export EKS_CLUSTER_NAME=eks-workshop-your-name-here-and-date`.
+> [!IMPORTANT]  When setting up the Cluster name, be sure to change it to something unique - so do NOT run this command: `export 
+> EKS_CLUSTER_NAME=eks-workshop`.  INSTEAD, you will want to name the cluster something unique, so this is an example: `export 
+> EKS_CLUSTER_NAME=eks-workshop-your-name-here-and-date`.
 
 
 <!--
