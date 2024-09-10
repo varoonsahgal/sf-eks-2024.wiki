@@ -45,9 +45,16 @@ Then, check the box on the bottom and Create the stack - the bottom should look 
 
 4. Once you have the link to your Cloud9 IDE, you can now create an EKS cluster inside your Cloud9 IDE.  We will use eksctl to create the EKS cluster per the instructions here: https://www.eksworkshop.com/docs/introduction/setup/your-account/using-eksctl
 
-> [!IMPORTANT]  When setting up the Cluster name, be sure to change it to something unique - so do NOT run this command: `export 
+> IMPORTANT  When setting up the Cluster name, be sure to change it to something unique - so do NOT run this command: `export 
 > EKS_CLUSTER_NAME=eks-workshop`.  INSTEAD, you will want to name the cluster something unique, so this is an example: `export 
 > EKS_CLUSTER_NAME=eks-workshop-your-name-here-and-date`.
+
+
+Eksctl is an IaC tool that is written in Go and uses CloudFormation (which is IaC that is AWS-native unlike Terraform which can be used with any cloud provider) behind the scenes.
+
+It will take about 20 minutes for your cluster to become ready, so we will do something in the meantime instead of waiting for our cluster creation to complete.
+
+**Note - please be sure NOT to run through the cleanup steps on that page, as that is something we will do at the end of the class!**
 
 
 <!--
