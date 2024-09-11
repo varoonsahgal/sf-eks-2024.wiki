@@ -47,8 +47,8 @@ Then, check the box on the bottom and Create the stack - the bottom should look 
 
 > IMPORTANT  When setting up the Cluster name, be sure to change it to something unique - so do NOT run this command: `export 
 > EKS_CLUSTER_NAME=eks-workshop`.  INSTEAD, you will want to name the cluster something unique, so this is an example: `export 
-> EKS_CLUSTER_NAME=eks-your-name-here`.   Please be sure to keep the length of the cluster name under 38 characters, otherwise you will run
-> into errors later.
+> EKS_CLUSTER_NAME=eks-your-name-here`.   Please be sure to keep the length of the cluster name short and unique, otherwise you will run
+> into errors later if it's too long.
 
 
 Eksctl is an IaC tool that is written in Go and uses CloudFormation (which is IaC that is AWS-native unlike Terraform which can be used with any cloud provider) behind the scenes.
