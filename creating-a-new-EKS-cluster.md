@@ -4,8 +4,10 @@ Once inside the Cloud9 environment, you can run this command - please substitute
 
 Then, run this command: 
 
-`curl -fsSL https://raw.githubusercontent.com/aws-samples/eks-workshop-v2/stable/cluster/eksctl/cluster.yaml | \
-envsubst | eksctl create cluster -f -`
+```
+curl -fsSL https://raw.githubusercontent.com/aws-samples/eks-workshop-v2/stable/cluster/eksctl/cluster.yaml | \
+envsubst | eksctl create cluster -f -
+```
 
 Give it 20 minutes to re-create your cluster.
 
