@@ -1,6 +1,6 @@
 For those of you who were unable to run the command `prepare-environment exposing/load-balancer` yesterday, you will need to recreate your clusters with a shorter name.  You can connect to your Cloud9 instance by going to https://us-west-2.console.aws.amazon.com/cloud9control/home?region=us-west-2#/ and then clicking on the link that says "Open".
 
-Once inside the Cloud9 environment, you can run this command: `export EKS_CLUSTER_NAME=eks-<your-name>`
+Once inside the Cloud9 environment, you can run this command - please substitute a short version of your name: `export EKS_CLUSTER_NAME=eks-<your-name>`
 
 Then, run this command: 
 
