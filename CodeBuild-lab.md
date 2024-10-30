@@ -4,7 +4,7 @@ Please make sure that you are doing everything in the `us-west-2` region.
 
 Then, execute the tutorial available at:
 
-https://docs.aws.amazon.com/codebuild/latest/userguide/getting-started.html
+https://docs.aws.amazon.com/codebuild/latest/userguide/getting-started-overview.html#getting-started
 
 Some notes:
 
