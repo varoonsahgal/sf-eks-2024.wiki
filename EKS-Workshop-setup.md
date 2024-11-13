@@ -34,7 +34,7 @@ Then, a form will pop up that looks like this:
 
 Go ahead and change the first field - leave all the other defaults alone:
 
-1. For the `Stack name`, go ahead and append in a unique name with your first initial and last name and then some numbers - for example - `eks-workshop-ide-jsmith292`.
+1. For the `Stack name`, go ahead and append in a unique name with your first initial and last name and then some numbers - for example - `eks-ide-jsmith292`.
 
 Then, check the box on the bottom in the section that says `Capabilities`, and Create the stack - the bottom should look something like this:
 
