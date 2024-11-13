@@ -20,6 +20,8 @@ This command will tell you if you have successfully authenticated and will respo
 
 # Setting up an EKS Cluster
 
+4.5. First off, you will need to attach the `CloudFrontFullAccess` policy to your user before anything.  This policy gives you permissions to create an IDE where we will be doing our work.
+
 
 5. Navigate here: https://www.eksworkshop.com/docs/introduction/setup/your-account/
 
@@ -27,23 +29,22 @@ Then, click on the link that says "Launch" next to the `us-west-2` region.
 
 Then, a form will pop up that looks like this:
  
-<img width="999" alt="Screenshot 2024-08-27 at 2 47 44 PM" src="https://github.com/user-attachments/assets/ceca4799-c087-41e3-a1e6-cacde2245a52">
+<img width="1105" alt="Screenshot 2024-11-13 at 12 37 27 AM" src="https://github.com/user-attachments/assets/0de6ae16-a195-4225-aa67-55391b5649ea">
 
-You will only need to change 2 fields - leave all the other defaults alone:
+
+Go ahead and change the first field - leave all the other defaults alone:
 
 1. For the `Stack name`, go ahead and append in a unique name with your first initial and last name and then some numbers - for example - `eks-workshop-ide-jsmith292`.
 
-2. And, for the `Cloud9Subnet` put in `subnet-01e1adc13cfc8cded`.
-
-Then, check the box on the bottom and Create the stack - the bottom should look something like this:
+Then, check the box on the bottom in the section that says `Capabilities`, and Create the stack - the bottom should look something like this:
 
 
+<img width="1133" alt="Screenshot 2024-11-13 at 12 38 51 AM" src="https://github.com/user-attachments/assets/fae131f8-692a-433b-b30c-3885772fb537">
 
-<img width="815" alt="Screenshot 2024-09-10 at 9 46 48 AM" src="https://github.com/user-attachments/assets/4e0a9749-6e17-4271-a7da-ce318ca71430">
 
-3.  You will then see a couple of CloudFormation stacks that will take about 5 minutest to create the IDE that we will later use to create clusters.  To find the link to the cloud 9 IDE, follow the instructions further down here: https://www.eksworkshop.com/docs/introduction/setup/your-account/
+3.  You will then see a couple of CloudFormation stacks that will take about 5 minutes to create a VSCode IDE that we will later use to create clusters.  To find the link to the VSCode IDE follow the instructions further down here: https://www.eksworkshop.com/docs/introduction/setup/your-account/
 
-4. Once you have the link to your Cloud9 IDE, you can now create an EKS cluster inside your Cloud9 IDE.  We will use eksctl to create the EKS cluster per the instructions here: https://www.eksworkshop.com/docs/introduction/setup/your-account/using-eksctl
+4. Once you have the link to your VSCode IDE, you can now create an EKS cluster inside your VSCode IDE.  We will use eksctl to create the EKS cluster per the instructions here: https://www.eksworkshop.com/docs/introduction/setup/your-account/using-eksctl
 
 > IMPORTANT  When setting up the Cluster name, be sure to change it to something unique - so do NOT run this command: `export 
 > EKS_CLUSTER_NAME=eks-workshop`.  INSTEAD, you will want to name the cluster something unique, so this is an example: `export 
