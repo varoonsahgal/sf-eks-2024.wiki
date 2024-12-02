@@ -34,7 +34,10 @@ Then, a form will pop up that looks like this:
 
 Go ahead and change the first field - leave all the other defaults alone:
 
-1. For the `Stack name`, go ahead and append in a unique name with your first initial and last name and then some numbers - for example - `eks-ide-jsmith292`.
+1. We will have to attach the `AdministratorAccess` policy to our user in order to do our EKS cluster setup.  The instructor will guide you in this - you will have to remove it later.
+
+For the `Stack name`, go ahead and append in a unique name with your first initial and last name and then some numbers - for example - `eks-ide-jsmith292`.
+
 
 Then, check the box on the bottom in the section that says `Capabilities`, and Create the stack - the bottom should look something like this:
 
@@ -57,6 +60,7 @@ It will take about 20 minutes for your cluster to become ready, so we will do so
 
 **Note - please be sure NOT to run through the cleanup steps on that page, as that is something we will do at the end of the class!**
 
+5. Go ahead and remove the `AdministratorAccess` policy from the user.
 
 <!--
 
