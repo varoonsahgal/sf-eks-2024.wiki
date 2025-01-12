@@ -50,7 +50,9 @@ appVersion: "1.0.0"
 ---
 
 ### **5. Modify the `values.yaml` File:**
-The `values.yaml` file holds the default configuration. Adjust it to reflect your service and deployment needs:
+The `values.yaml` file holds the default configuration. Go ahead and adjust it to reflect your service and deployment needs:
+
+
 ```yaml
 replicaCount: 2
 
@@ -66,6 +68,12 @@ service:
 deployment:
   containerPort: 80
 ```
+
+You might be wondering what `pullpolicy` means - here are some common values for that field:
+
+* IfNotPresent: Pulls the image only if it is not already present on the node. This is the default behavior for images with a specific tag.
+* Always: Always pulls the image from the repository, even if it exists locally. Useful for latest tags or during active development.
+* Never: Never pulls the image from the repository. The image must already be present on the node.
 
 ---
 
