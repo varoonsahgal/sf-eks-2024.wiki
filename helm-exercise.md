@@ -127,10 +127,16 @@ spec:
 ---
 
 ### **7. Validate the Chart Locally:**
-Use the `helm template` command to render the Kubernetes YAML files and ensure correctness:
+Use the `helm template` command to render the Kubernetes YAML files and ensure correctness.  
+
+Before running the command you can delete some of the files we do NOT need from the boilerplate code - namely, the serviceaccount.yaml, ingress.yaml, hpa.yaml, notes.txt.
+
+
+
 ```bash
 helm template my-service
 ```
+
 
 ---
 
