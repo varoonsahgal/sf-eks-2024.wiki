@@ -223,7 +223,201 @@ helm install my-release ./my-service
 - **`./my-service`**: Path to your chart.
 
 ---
+### **8.5 Deploy the Chart:**
+After you run the chart in your cluster via install, you will notice that you can not really access the service directly in the browser to view nginx since it's a service of type ClusterIP (accessible only inside the cluster).
 
+So, you could do run this command to forward the cluster port 80 to 8080 on your localhost:
+
+```
+kubectl port-forward svc/my-release-service 8080:80 
+```
+
+Then, you can access the page at localhost:8080.
+
+However, we could come up with a better solution. We can have a separate values yaml for dev and one for prod.  We will use nodeport for dev to expose it, and ClusterIP for prod.
+
+### Refactoring the Service to Use NodePort (Dev) and ClusterIP (Prod)
+
+To maintain a **single Helm chart** that supports both `NodePort` for development and `ClusterIP` for production, you can achieve this by parameterizing the service type in your `values.yaml` file. Here’s how you can refactor and manage it:
+
+
+### **Step 1: Update the `values.yaml` File** 📝
+Define separate configuration files for **dev** and **prod**, specifying the service type for each environment.
+
+#### Default `values.yaml` (Base Configuration):
+```yaml
+service:
+  type: ClusterIP # Default to production setting
+  port: 80
+  nodePort: null # Used only for NodePort
+```
+
+#### Create `values-dev.yaml` (Development Configuration):
+```yaml
+service:
+  type: NodePort
+  port: 80
+  nodePort: 30001 # Choose a specific NodePort or let Kubernetes allocate dynamically
+```
+
+#### Create `values-prod.yaml` (Production Configuration):
+```yaml
+service:
+  type: ClusterIP
+  port: 80
+```
+
+---
+
+### **Step 2: Refactor the `service.yaml` Template** 🛠️
+Modify the `templates/service.yaml` file to make the service type and NodePort configurable.
+
+```yaml
+apiVersion: v1
+kind: Service
+metadata:
+  name: {{ .Release.Name }}-service
+  labels:
+    app: {{ .Chart.Name }}
+spec:
+  type: {{ .Values.service.type }}
+  ports:
+  - port: {{ .Values.service.port }}
+    targetPort: {{ .Values.service.port }}
+    {{- if eq .Values.service.type "NodePort" }}
+    nodePort: {{ .Values.service.nodePort | default "" }}
+    {{- end }}
+  selector:
+    app: {{ .Chart.Name }}
+```
+
+#### Key Changes:
+1. **Service Type**: Dynamically sets `type` (`ClusterIP` or `NodePort`) based on `values.yaml`.
+2. **NodePort**: Adds a `nodePort` field only when `type` is `NodePort`.
+3. **Default Handling**: Uses `| default ""` to avoid errors if `nodePort` is not set for environments that don’t need it.
+
+---
+
+### **Step 3: Test the Helm Chart Locally** 🧪
+Use the `helm template` command to verify the output for both environments.
+
+#### Test for Development:
+```bash
+helm template my-service ./my-chart -f values-dev.yaml
+```
+
+Rendered `service.yaml` for development:
+```yaml
+apiVersion: v1
+kind: Service
+metadata:
+  name: my-service-service
+  labels:
+    app: my-service
+spec:
+  type: NodePort
+  ports:
+  - port: 80
+    targetPort: 80
+    nodePort: 30001
+  selector:
+    app: my-service
+```
+
+#### Test for Production:
+```bash
+helm template my-service ./my-chart -f values-prod.yaml
+```
+
+Rendered `service.yaml` for production:
+```yaml
+apiVersion: v1
+kind: Service
+metadata:
+  name: my-service-service
+  labels:
+    app: my-service
+spec:
+  type: ClusterIP
+  ports:
+  - port: 80
+    targetPort: 80
+  selector:
+    app: my-service
+```
+
+---
+
+### **Step 4: Deploy to Kubernetes** 🚀
+Use the appropriate configuration file (`values-dev.yaml` or `values-prod.yaml`) when deploying the chart.
+
+#### Deploy to Dev Environment (NodePort):
+```bash
+helm install my-service ./my-chart -f values-dev.yaml
+```
+
+1. Get the service details:
+   ```bash
+   kubectl get svc
+   ```
+   Example output:
+   ```
+   NAME                  TYPE       CLUSTER-IP       EXTERNAL-IP   PORT(S)          AGE
+   my-service-service    NodePort   10.96.123.45     <none>        80:30001/TCP     1m
+   ```
+
+2. Access the service in the browser:
+   ```
+   http://<node-ip>:30001
+   ```
+
+#### Deploy to Prod Environment (ClusterIP):
+```bash
+helm install my-service ./my-chart -f values-prod.yaml
+```
+
+1. Get the service details:
+   ```bash
+   kubectl get svc
+   ```
+   Example output:
+   ```
+   NAME                  TYPE       CLUSTER-IP       EXTERNAL-IP   PORT(S)          AGE
+   my-service-service    ClusterIP  10.96.123.45     <none>        80/TCP           1m
+   ```
+
+2. Access is internal only (e.g., from another service within the cluster).
+
+---
+
+### **Step 5: Automate Environment-Specific Configurations** 🛠️
+You can use automation tools like CI/CD pipelines to dynamically select the correct values file based on the target environment.
+
+#### Example with Helm Commands:
+- Development:
+  ```bash
+  helm upgrade --install my-service ./my-chart -f values-dev.yaml
+  ```
+- Production:
+  ```bash
+  helm upgrade --install my-service ./my-chart -f values-prod.yaml
+  ```
+
+---
+
+### **Advantages of This Approach** ✨
+1. **Single Chart for Multiple Environments**:
+   - Simplifies maintenance by keeping shared logic in one place.
+
+2. **Parameterization**:
+   - Easily customize configurations without duplicating templates.
+
+3. **Flexibility**:
+   - Supports both local and cloud-based setups.
+
+Now you can use NodePort for dev and ClusterIP for prod while maintaining clean and reusable Helm charts! 🎉
+
+---
 ### **9. Verify the Deployment:**
 Check that the resources were created successfully:
 ```bash
