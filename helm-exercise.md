@@ -123,11 +123,6 @@ spec:
   selector:
     app: {{ .Chart.Name }}
 ```
-
----
-
-Here’s an updated and more detailed explanation for step **7** with fun emojis to make it more engaging, along with clarifications about what the `helm template` command does:
-
 ---
 
 ### **7. Validate the Chart Locally** 🚀🔍
