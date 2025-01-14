@@ -129,6 +129,9 @@ spec:
 Before deploying your Helm chart to a Kubernetes cluster, you should validate its templates. This ensures they render correctly and align with the expected Kubernetes manifests.
 
 #### **What Does `helm template` Do?** 🤔
+
+> NOTE: don't actually run the `helm template` command just yet.  
+
 The `helm template` command:
 - **Renders Templates Locally**: It processes all `.yaml` files in the `templates/` directory, replacing variables, resolving functions, and applying logic based on the `values.yaml` file (or any overrides).
 - **Does Not Connect to Kubernetes**: Unlike `helm install`, this command does not interact with a Kubernetes cluster. It's purely local.
