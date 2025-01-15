@@ -239,7 +239,7 @@ However, we could come up with a better solution. We can have a separate values 
 To maintain a **single Helm chart** that supports both `NodePort` for development and `ClusterIP` for production, you can achieve this by parameterizing the service type in your `values.yaml` file. Here’s how you can refactor and manage it:
 
 
-### **Step 1: Update the `values.yaml` File** 📝
+### **8.5 - Step 1: Update the `values.yaml` File** 📝
 Define separate configuration files for **dev** and **prod**, specifying the service type for each environment.
 
 #### Default `values.yaml` (Base Configuration):
@@ -267,7 +267,7 @@ service:
 
 ---
 
-### **Step 2: Refactor the `service.yaml` Template** 🛠️
+### **8.5-Step 2: Refactor the `service.yaml` Template** 🛠️
 Modify the `templates/service.yaml` file to make the service type and NodePort configurable.
 
 ```yaml
@@ -296,12 +296,12 @@ spec:
 
 ---
 
-### **Step 3: Test the Helm Chart Locally** 🧪
+### **8.5-Step 3: Test the Helm Chart Locally** 🧪
 Use the `helm template` command to verify the output for both environments.
 
 #### Test for Development:
 ```bash
-helm template my-service ./my-chart -f values-dev.yaml
+helm template ./my-service -f ./my-service/values-dev.yaml
 ```
 
 Rendered `service.yaml` for development:
@@ -324,7 +324,7 @@ spec:
 
 #### Test for Production:
 ```bash
-helm template my-service ./my-chart -f values-prod.yaml
+helm template ./my-service -f ./my-service/values-prod.yaml
 ```
 
 Rendered `service.yaml` for production:
@@ -346,12 +346,12 @@ spec:
 
 ---
 
-### **Step 4: Deploy to Kubernetes** 🚀
+### **8.5-Step 4: Deploy to Kubernetes** 🚀
 Use the appropriate configuration file (`values-dev.yaml` or `values-prod.yaml`) when deploying the chart.
 
-#### Deploy to Dev Environment (NodePort):
+#### Deploy Dev Environment (NodePort):
 ```bash
-helm install my-service ./my-chart -f values-dev.yaml
+helm install my-release ./my-service -f ./my-service/values-dev.yaml
 ```
 
 1. Get the service details:
@@ -369,9 +369,9 @@ helm install my-service ./my-chart -f values-dev.yaml
    http://<node-ip>:30001
    ```
 
-#### Deploy to Prod Environment (ClusterIP):
+#### Deploy Prod Environment (ClusterIP):
 ```bash
-helm install my-service ./my-chart -f values-prod.yaml
+helm install my-release ./my-service -f ./my-service/values-prod.yaml
 ```
 
 1. Get the service details:
@@ -386,20 +386,7 @@ helm install my-service ./my-chart -f values-prod.yaml
 
 2. Access is internal only (e.g., from another service within the cluster).
 
----
 
-### **Step 5: Automate Environment-Specific Configurations** 🛠️
-You can use automation tools like CI/CD pipelines to dynamically select the correct values file based on the target environment.
-
-#### Example with Helm Commands:
-- Development:
-  ```bash
-  helm upgrade --install my-service ./my-chart -f values-dev.yaml
-  ```
-- Production:
-  ```bash
-  helm upgrade --install my-service ./my-chart -f values-prod.yaml
-  ```
 
 ---
 
