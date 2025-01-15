@@ -351,7 +351,7 @@ Use the appropriate configuration file (`values-dev.yaml` or `values-prod.yaml`)
 
 #### Deploy Dev Environment (NodePort):
 ```bash
-helm install my-release ./my-service -f ./my-service/values-dev.yaml
+helm install my-release-dev ./my-service -f ./my-service/values-dev.yaml
 ```
 
 1. Get the service details:
@@ -371,20 +371,27 @@ helm install my-release ./my-service -f ./my-service/values-dev.yaml
 
 #### Deploy Prod Environment (ClusterIP):
 ```bash
-helm install my-release ./my-service -f ./my-service/values-prod.yaml
+helm install my-release-prod ./my-service -f ./my-service/values-prod.yaml
 ```
 
-1. Get the service details:
+1. Get the service details - you should see both the dev and prod services.  Note that they have different names:
+
    ```bash
    kubectl get svc
    ```
    Example output:
    ```
-   NAME                  TYPE       CLUSTER-IP       EXTERNAL-IP   PORT(S)          AGE
-   my-service-service    ClusterIP  10.96.123.45     <none>        80/TCP           1m
+   NAME                              TYPE       CLUSTER-IP       EXTERNAL-IP   PORT(S)          AGE
+   service my-release-prod-service   ClusterIP  10.96.123.45     <none>        80/TCP           1m
    ```
 
 2. Access is internal only (e.g., from another service within the cluster).
+
+3. To list all helm releases we can do `helm list`.  Note that we installed multiple releases from the SAME helm chart.  Of course, each release name must be unique.
+
+4. In Minikube, to bring up a service you would have to do something like `minikube service my-release-dev-service `
+
+
 
 
 
