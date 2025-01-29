@@ -38,6 +38,12 @@ eksctl create iamidentitymapping | This is the eksctl command to map an IAM iden
 --username eks-admin | The username that the IAM user will be assigned inside Kubernetes. In this case, student-lab-23 will be recognized as eks-admin in Kubernetes.
 
 
+You can validate that this worked by running this command:
+
+```
+kubectl get configmap -n kube-system aws-auth -o yaml
+```
+
 <h3>🎯 <strong>Final Outcome</strong></h3>
 <ul>
 <li><code inline="">student-lab-23</code> can now <strong>fully manage</strong> the EKS cluster as an admin.</li>
